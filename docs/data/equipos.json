@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-11-28T22:47:06Z",
+  "actualizado": "2026-11-29T15:30:33Z",
   "temporada": "2026/27",
   "partidos_historico": 8711,
   "ultimo_partido": {
@@ -34,7 +34,7 @@
    {
     "equipo": "Ath Madrid",
     "elo": 1816,
-    "ataque": 1.681,
+    "ataque": 1.68,
     "defensa": 0.627
    },
    {
@@ -46,7 +46,7 @@
    {
     "equipo": "Villarreal",
     "elo": 1726,
-    "ataque": 1.685,
+    "ataque": 1.684,
     "defensa": 0.798
    },
    {
@@ -186,7 +186,7 @@
    {
     "equipo": "Granada",
     "elo": 1507,
-    "ataque": 0.994,
+    "ataque": 0.995,
     "defensa": 1.092
    },
    {
@@ -240,7 +240,7 @@
    {
     "equipo": "Valladolid",
     "elo": 1421,
-    "ataque": 0.862,
+    "ataque": 0.863,
     "defensa": 1.252
    },
    {
