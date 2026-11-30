@@ -1,11 +1,11 @@
 {
  "meta": {
-  "actualizado": "2026-11-29T23:07:30Z",
+  "actualizado": "2026-11-30T19:07:46Z",
   "temporada": "2026/27",
-  "partidos_historico": 8711,
+  "partidos_historico": 8730,
   "ultimo_partido": {
-   "Primera": "2026-11-23",
-   "Segunda": "2026-11-23"
+   "Primera": "2026-11-29",
+   "Segunda": "2026-11-29"
   },
   "peso_modelo": {
    "Primera": 0.0,
@@ -29,28 +29,28 @@
  "divisiones": {
   "Primera": {
    "total": {
-    "partidos": 889,
+    "partidos": 898,
     "modelo": {
-     "partidos": 889,
-     "aciertos": 476,
-     "acierto": 0.5354330708661418,
-     "logloss": 0.9725207613316762,
-     "acierto_doble": 0.7626546681664792,
+     "partidos": 898,
+     "aciertos": 480,
+     "acierto": 0.534521158129176,
+     "logloss": 0.9751553554660561,
+     "acierto_doble": 0.7628062360801782,
      "por_confianza": [
       {
        "umbral": 0.5,
-       "partidos": 389,
-       "aciertos": 257
+       "partidos": 395,
+       "aciertos": 259
       },
       {
        "umbral": 0.6,
-       "partidos": 201,
-       "aciertos": 155
+       "partidos": 203,
+       "aciertos": 156
       },
       {
        "umbral": 0.7,
-       "partidos": 93,
-       "aciertos": 80
+       "partidos": 95,
+       "aciertos": 81
       },
       {
        "umbral": 0.8,
@@ -60,26 +60,26 @@
      ]
     },
     "modelo_con_cuotas": {
-     "partidos": 889,
-     "aciertos": 476,
-     "acierto": 0.5354330708661418,
-     "logloss": 0.9725207613316762,
-     "acierto_doble": 0.7626546681664792,
+     "partidos": 898,
+     "aciertos": 480,
+     "acierto": 0.534521158129176,
+     "logloss": 0.9751553554660561,
+     "acierto_doble": 0.7628062360801782,
      "por_confianza": [
       {
        "umbral": 0.5,
-       "partidos": 389,
-       "aciertos": 257
+       "partidos": 395,
+       "aciertos": 259
       },
       {
        "umbral": 0.6,
-       "partidos": 201,
-       "aciertos": 155
+       "partidos": 203,
+       "aciertos": 156
       },
       {
        "umbral": 0.7,
-       "partidos": 93,
-       "aciertos": 80
+       "partidos": 95,
+       "aciertos": 81
       },
       {
        "umbral": 0.8,
@@ -89,67 +89,67 @@
      ]
     },
     "casas": {
-     "partidos": 889,
-     "aciertos": 488,
-     "acierto": 0.5489313835770528,
-     "logloss": 0.9531935606274408,
-     "acierto_doble": 0.7941507311586051,
+     "partidos": 898,
+     "aciertos": 492,
+     "acierto": 0.5478841870824054,
+     "logloss": 0.9553799853399089,
+     "acierto_doble": 0.7939866369710468,
      "por_confianza": [
       {
        "umbral": 0.5,
-       "partidos": 403,
-       "aciertos": 268
+       "partidos": 408,
+       "aciertos": 271
       },
       {
        "umbral": 0.6,
-       "partidos": 206,
-       "aciertos": 160
+       "partidos": 209,
+       "aciertos": 162
       },
       {
        "umbral": 0.7,
-       "partidos": 108,
-       "aciertos": 99
+       "partidos": 110,
+       "aciertos": 100
       },
       {
        "umbral": 0.8,
-       "partidos": 28,
+       "partidos": 29,
        "aciertos": 26
       }
      ]
     },
     "mezcla": {
-     "partidos": 889,
-     "aciertos": 488,
-     "acierto": 0.5489313835770528,
-     "logloss": 0.9531935606274408,
-     "acierto_doble": 0.7941507311586051,
+     "partidos": 898,
+     "aciertos": 492,
+     "acierto": 0.5478841870824054,
+     "logloss": 0.9553799853399089,
+     "acierto_doble": 0.7939866369710468,
      "por_confianza": [
       {
        "umbral": 0.5,
-       "partidos": 403,
-       "aciertos": 268
+       "partidos": 408,
+       "aciertos": 271
       },
       {
        "umbral": 0.6,
-       "partidos": 206,
-       "aciertos": 160
+       "partidos": 209,
+       "aciertos": 162
       },
       {
        "umbral": 0.7,
-       "partidos": 108,
-       "aciertos": 99
+       "partidos": 110,
+       "aciertos": 100
       },
       {
        "umbral": 0.8,
-       "partidos": 28,
+       "partidos": 29,
        "aciertos": 26
       }
      ]
     },
     "reparto_real": {
-     "1": 0.4634420697412823,
-     "X": 0.2508436445444319,
-     "2": 0.2857142857142857
+     "1": 0.45879732739420936,
+     "X": 0.24944320712694878,
+     "2": 0.29175946547884185
     }
    },
    "temporadas": {
@@ -159,7 +159,7 @@
       "partidos": 380,
       "aciertos": 200,
       "acierto": 0.5263157894736842,
-      "logloss": 0.97626466650332,
+      "logloss": 0.976264666184105,
       "acierto_doble": 0.7921052631578948,
       "por_confianza": [
        {
@@ -188,7 +188,7 @@
       "partidos": 380,
       "aciertos": 200,
       "acierto": 0.5263157894736842,
-      "logloss": 0.97626466650332,
+      "logloss": 0.976264666184105,
       "acierto_doble": 0.7921052631578948,
       "por_confianza": [
        {
@@ -283,7 +283,7 @@
       "partidos": 380,
       "aciertos": 205,
       "acierto": 0.5394736842105263,
-      "logloss": 0.9772122766913263,
+      "logloss": 0.9772122759012037,
       "acierto_doble": 0.7394736842105263,
       "por_confianza": [
        {
@@ -312,7 +312,7 @@
       "partidos": 380,
       "aciertos": 205,
       "acierto": 0.5394736842105263,
-      "logloss": 0.9772122766913263,
+      "logloss": 0.9772122759012037,
       "acierto_doble": 0.7394736842105263,
       "por_confianza": [
        {
@@ -402,28 +402,28 @@
      }
     },
     "2026/27": {
-     "partidos": 129,
+     "partidos": 138,
      "modelo": {
-      "partidos": 129,
-      "aciertos": 71,
-      "acierto": 0.5503875968992248,
-      "logloss": 0.9476722357356172,
-      "acierto_doble": 0.7441860465116279,
+      "partidos": 138,
+      "aciertos": 75,
+      "acierto": 0.5434782608695652,
+      "logloss": 0.966436747942761,
+      "acierto_doble": 0.7463768115942029,
       "por_confianza": [
        {
         "umbral": 0.5,
-        "partidos": 55,
-        "aciertos": 38
+        "partidos": 61,
+        "aciertos": 40
        },
        {
         "umbral": 0.6,
-        "partidos": 28,
-        "aciertos": 25
+        "partidos": 30,
+        "aciertos": 26
        },
        {
         "umbral": 0.7,
-        "partidos": 15,
-        "aciertos": 14
+        "partidos": 17,
+        "aciertos": 15
        },
        {
         "umbral": 0.8,
@@ -433,26 +433,26 @@
       ]
      },
      "modelo_con_cuotas": {
-      "partidos": 129,
-      "aciertos": 71,
-      "acierto": 0.5503875968992248,
-      "logloss": 0.9476722357356172,
-      "acierto_doble": 0.7441860465116279,
+      "partidos": 138,
+      "aciertos": 75,
+      "acierto": 0.5434782608695652,
+      "logloss": 0.966436747942761,
+      "acierto_doble": 0.7463768115942029,
       "por_confianza": [
        {
         "umbral": 0.5,
-        "partidos": 55,
-        "aciertos": 38
+        "partidos": 61,
+        "aciertos": 40
        },
        {
         "umbral": 0.6,
-        "partidos": 28,
-        "aciertos": 25
+        "partidos": 30,
+        "aciertos": 26
        },
        {
         "umbral": 0.7,
-        "partidos": 15,
-        "aciertos": 14
+        "partidos": 17,
+        "aciertos": 15
        },
        {
         "umbral": 0.8,
@@ -462,90 +462,90 @@
       ]
      },
      "casas": {
-      "partidos": 129,
-      "aciertos": 72,
-      "acierto": 0.5581395348837209,
-      "logloss": 0.9210397298675298,
-      "acierto_doble": 0.7829457364341085,
+      "partidos": 138,
+      "aciertos": 76,
+      "acierto": 0.5507246376811594,
+      "logloss": 0.9373643231185113,
+      "acierto_doble": 0.782608695652174,
       "por_confianza": [
        {
         "umbral": 0.5,
-        "partidos": 59,
-        "aciertos": 41
+        "partidos": 64,
+        "aciertos": 44
        },
        {
         "umbral": 0.6,
-        "partidos": 36,
-        "aciertos": 30
+        "partidos": 39,
+        "aciertos": 32
        },
        {
         "umbral": 0.7,
-        "partidos": 21,
-        "aciertos": 21
+        "partidos": 23,
+        "aciertos": 22
        },
        {
         "umbral": 0.8,
-        "partidos": 8,
+        "partidos": 9,
         "aciertos": 8
        }
       ]
      },
      "mezcla": {
-      "partidos": 129,
-      "aciertos": 72,
-      "acierto": 0.5581395348837209,
-      "logloss": 0.9210397298675298,
-      "acierto_doble": 0.7829457364341085,
+      "partidos": 138,
+      "aciertos": 76,
+      "acierto": 0.5507246376811594,
+      "logloss": 0.9373643231185113,
+      "acierto_doble": 0.782608695652174,
       "por_confianza": [
        {
         "umbral": 0.5,
-        "partidos": 59,
-        "aciertos": 41
+        "partidos": 64,
+        "aciertos": 44
        },
        {
         "umbral": 0.6,
-        "partidos": 36,
-        "aciertos": 30
+        "partidos": 39,
+        "aciertos": 32
        },
        {
         "umbral": 0.7,
-        "partidos": 21,
-        "aciertos": 21
+        "partidos": 23,
+        "aciertos": 22
        },
        {
         "umbral": 0.8,
-        "partidos": 8,
+        "partidos": 9,
         "aciertos": 8
        }
       ]
      },
      "reparto_real": {
-      "1": 0.4418604651162791,
-      "X": 0.2558139534883721,
-      "2": 0.3023255813953488
+      "1": 0.41304347826086957,
+      "X": 0.2463768115942029,
+      "2": 0.34057971014492755
      }
     }
    }
   },
   "Segunda": {
    "total": {
-    "partidos": 1078,
+    "partidos": 1088,
     "modelo": {
-     "partidos": 1078,
-     "aciertos": 509,
-     "acierto": 0.47217068645640076,
-     "logloss": 1.0438625132811867,
-     "acierto_doble": 0.7448979591836735,
+     "partidos": 1088,
+     "aciertos": 515,
+     "acierto": 0.4733455882352941,
+     "logloss": 1.0423453065374864,
+     "acierto_doble": 0.7454044117647058,
      "por_confianza": [
       {
        "umbral": 0.5,
-       "partidos": 319,
-       "aciertos": 183
+       "partidos": 323,
+       "aciertos": 186
       },
       {
        "umbral": 0.6,
-       "partidos": 74,
-       "aciertos": 51
+       "partidos": 76,
+       "aciertos": 53
       },
       {
        "umbral": 0.7,
@@ -560,21 +560,21 @@
      ]
     },
     "modelo_con_cuotas": {
-     "partidos": 1078,
-     "aciertos": 509,
-     "acierto": 0.47217068645640076,
-     "logloss": 1.0438625132811867,
-     "acierto_doble": 0.7448979591836735,
+     "partidos": 1088,
+     "aciertos": 515,
+     "acierto": 0.4733455882352941,
+     "logloss": 1.0423453065374864,
+     "acierto_doble": 0.7454044117647058,
      "por_confianza": [
       {
        "umbral": 0.5,
-       "partidos": 319,
-       "aciertos": 183
+       "partidos": 323,
+       "aciertos": 186
       },
       {
        "umbral": 0.6,
-       "partidos": 74,
-       "aciertos": 51
+       "partidos": 76,
+       "aciertos": 53
       },
       {
        "umbral": 0.7,
@@ -589,21 +589,21 @@
      ]
     },
     "casas": {
-     "partidos": 1078,
-     "aciertos": 535,
-     "acierto": 0.4962894248608534,
-     "logloss": 1.0213609690189744,
-     "acierto_doble": 0.7773654916512059,
+     "partidos": 1088,
+     "aciertos": 542,
+     "acierto": 0.49816176470588236,
+     "logloss": 1.0198367102554948,
+     "acierto_doble": 0.7784926470588235,
      "por_confianza": [
       {
        "umbral": 0.5,
-       "partidos": 322,
-       "aciertos": 202
+       "partidos": 326,
+       "aciertos": 206
       },
       {
        "umbral": 0.6,
-       "partidos": 71,
-       "aciertos": 54
+       "partidos": 72,
+       "aciertos": 55
       },
       {
        "umbral": 0.7,
@@ -618,21 +618,21 @@
      ]
     },
     "mezcla": {
-     "partidos": 1078,
-     "aciertos": 535,
-     "acierto": 0.4962894248608534,
-     "logloss": 1.0213609690189744,
-     "acierto_doble": 0.7773654916512059,
+     "partidos": 1088,
+     "aciertos": 542,
+     "acierto": 0.49816176470588236,
+     "logloss": 1.0198367102554948,
+     "acierto_doble": 0.7784926470588235,
      "por_confianza": [
       {
        "umbral": 0.5,
-       "partidos": 322,
-       "aciertos": 202
+       "partidos": 326,
+       "aciertos": 206
       },
       {
        "umbral": 0.6,
-       "partidos": 71,
-       "aciertos": 54
+       "partidos": 72,
+       "aciertos": 55
       },
       {
        "umbral": 0.7,
@@ -647,9 +647,9 @@
      ]
     },
     "reparto_real": {
-     "1": 0.4536178107606679,
-     "X": 0.2597402597402597,
-     "2": 0.28664192949907236
+     "1": 0.45588235294117646,
+     "X": 0.25919117647058826,
+     "2": 0.2849264705882353
     }
    },
    "temporadas": {
@@ -659,7 +659,7 @@
       "partidos": 459,
       "aciertos": 223,
       "acierto": 0.485838779956427,
-      "logloss": 1.0408796159167535,
+      "logloss": 1.0408796158344098,
       "acierto_doble": 0.7320261437908496,
       "por_confianza": [
        {
@@ -688,7 +688,7 @@
       "partidos": 459,
       "aciertos": 223,
       "acierto": 0.485838779956427,
-      "logloss": 1.0408796159167535,
+      "logloss": 1.0408796158344098,
       "acierto_doble": 0.7320261437908496,
       "por_confianza": [
        {
@@ -783,7 +783,7 @@
       "partidos": 459,
       "aciertos": 210,
       "acierto": 0.45751633986928103,
-      "logloss": 1.0585088710426689,
+      "logloss": 1.058508870759834,
       "acierto_doble": 0.7320261437908496,
       "por_confianza": [
        {
@@ -812,7 +812,7 @@
       "partidos": 459,
       "aciertos": 210,
       "acierto": 0.45751633986928103,
-      "logloss": 1.0585088710426689,
+      "logloss": 1.058508870759834,
       "acierto_doble": 0.7320261437908496,
       "por_confianza": [
        {
@@ -902,23 +902,23 @@
      }
     },
     "2026/27": {
-     "partidos": 160,
+     "partidos": 170,
      "modelo": {
-      "partidos": 160,
-      "aciertos": 76,
-      "acierto": 0.475,
-      "logloss": 1.0104029612671526,
-      "acierto_doble": 0.81875,
+      "partidos": 170,
+      "aciertos": 82,
+      "acierto": 0.4823529411764706,
+      "logloss": 1.0026610480354543,
+      "acierto_doble": 0.8176470588235294,
       "por_confianza": [
        {
         "umbral": 0.5,
-        "partidos": 56,
-        "aciertos": 33
+        "partidos": 60,
+        "aciertos": 36
        },
        {
         "umbral": 0.6,
-        "partidos": 14,
-        "aciertos": 12
+        "partidos": 16,
+        "aciertos": 14
        },
        {
         "umbral": 0.7,
@@ -933,21 +933,21 @@
       ]
      },
      "modelo_con_cuotas": {
-      "partidos": 160,
-      "aciertos": 76,
-      "acierto": 0.475,
-      "logloss": 1.0104029612671526,
-      "acierto_doble": 0.81875,
+      "partidos": 170,
+      "aciertos": 82,
+      "acierto": 0.4823529411764706,
+      "logloss": 1.0026610480354543,
+      "acierto_doble": 0.8176470588235294,
       "por_confianza": [
        {
         "umbral": 0.5,
-        "partidos": 56,
-        "aciertos": 33
+        "partidos": 60,
+        "aciertos": 36
        },
        {
         "umbral": 0.6,
-        "partidos": 14,
-        "aciertos": 12
+        "partidos": 16,
+        "aciertos": 14
        },
        {
         "umbral": 0.7,
@@ -962,21 +962,21 @@
       ]
      },
      "casas": {
-      "partidos": 160,
-      "aciertos": 83,
-      "acierto": 0.51875,
-      "logloss": 1.0003893306843135,
-      "acierto_doble": 0.7875,
+      "partidos": 170,
+      "aciertos": 90,
+      "acierto": 0.5294117647058824,
+      "logloss": 0.9918677003824348,
+      "acierto_doble": 0.7941176470588235,
       "por_confianza": [
        {
         "umbral": 0.5,
-        "partidos": 46,
-        "aciertos": 32
+        "partidos": 50,
+        "aciertos": 36
        },
        {
         "umbral": 0.6,
-        "partidos": 14,
-        "aciertos": 12
+        "partidos": 15,
+        "aciertos": 13
        },
        {
         "umbral": 0.7,
@@ -991,21 +991,21 @@
       ]
      },
      "mezcla": {
-      "partidos": 160,
-      "aciertos": 83,
-      "acierto": 0.51875,
-      "logloss": 1.0003893306843135,
-      "acierto_doble": 0.7875,
+      "partidos": 170,
+      "aciertos": 90,
+      "acierto": 0.5294117647058824,
+      "logloss": 0.9918677003824348,
+      "acierto_doble": 0.7941176470588235,
       "por_confianza": [
        {
         "umbral": 0.5,
-        "partidos": 46,
-        "aciertos": 32
+        "partidos": 50,
+        "aciertos": 36
        },
        {
         "umbral": 0.6,
-        "partidos": 14,
-        "aciertos": 12
+        "partidos": 15,
+        "aciertos": 13
        },
        {
         "umbral": 0.7,
@@ -1020,9 +1020,9 @@
       ]
      },
      "reparto_real": {
-      "1": 0.45625,
-      "X": 0.21875,
-      "2": 0.325
+      "1": 0.47058823529411764,
+      "X": 0.21764705882352942,
+      "2": 0.31176470588235294
      }
     }
    }
