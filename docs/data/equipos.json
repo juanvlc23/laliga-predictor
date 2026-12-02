@@ -1,11 +1,11 @@
 {
  "meta": {
-  "actualizado": "2026-11-30T19:07:46Z",
+  "actualizado": "2026-12-02T02:21:18Z",
   "temporada": "2026/27",
-  "partidos_historico": 8730,
+  "partidos_historico": 8732,
   "ultimo_partido": {
-   "Primera": "2026-11-29",
-   "Segunda": "2026-11-29"
+   "Primera": "2026-11-30",
+   "Segunda": "2026-11-30"
   },
   "peso_modelo": {
    "Primera": 0.0,
@@ -22,122 +22,122 @@
    {
     "equipo": "Barcelona",
     "elo": 1989,
-    "ataque": 2.759,
-    "defensa": 0.66
+    "ataque": 2.76,
+    "defensa": 0.663
    },
    {
     "equipo": "Real Madrid",
     "elo": 1907,
     "ataque": 1.982,
-    "defensa": 0.571
+    "defensa": 0.573
    },
    {
     "equipo": "Ath Madrid",
     "elo": 1821,
-    "ataque": 1.681,
-    "defensa": 0.631
+    "ataque": 1.682,
+    "defensa": 0.635
    },
    {
     "equipo": "Villarreal",
     "elo": 1735,
     "ataque": 1.669,
-    "defensa": 0.782
+    "defensa": 0.785
    },
    {
     "equipo": "Betis",
     "elo": 1734,
-    "ataque": 1.425,
-    "defensa": 0.769
+    "ataque": 1.426,
+    "defensa": 0.772
    },
    {
     "equipo": "Ath Bilbao",
     "elo": 1643,
-    "ataque": 1.231,
-    "defensa": 0.769
+    "ataque": 1.227,
+    "defensa": 0.772
    },
    {
     "equipo": "Vallecano",
     "elo": 1634,
-    "ataque": 1.044,
+    "ataque": 1.045,
     "defensa": 0.779
    },
    {
     "equipo": "Sociedad",
     "elo": 1627,
     "ataque": 1.427,
-    "defensa": 1.007
+    "defensa": 1.01
    },
    {
     "equipo": "Alaves",
     "elo": 1622,
-    "ataque": 1.154,
-    "defensa": 0.823
+    "ataque": 1.155,
+    "defensa": 0.826
    },
    {
     "equipo": "Celta",
     "elo": 1620,
-    "ataque": 1.164,
-    "defensa": 0.758
+    "ataque": 1.163,
+    "defensa": 0.759
    },
    {
     "equipo": "Sevilla",
     "elo": 1619,
     "ataque": 1.243,
-    "defensa": 0.925
+    "defensa": 0.928
    },
    {
     "equipo": "Valencia",
     "elo": 1618,
-    "ataque": 1.009,
-    "defensa": 0.838
+    "ataque": 1.007,
+    "defensa": 0.839
    },
    {
     "equipo": "Santander",
     "elo": 1608,
-    "ataque": 1.431,
-    "defensa": 1.281
+    "ataque": 1.433,
+    "defensa": 1.284
    },
    {
     "equipo": "Espanol",
-    "elo": 1590,
-    "ataque": 1.0,
-    "defensa": 0.778
+    "elo": 1588,
+    "ataque": 0.975,
+    "defensa": 0.769
    },
    {
     "equipo": "Elche",
     "elo": 1585,
-    "ataque": 1.15,
-    "defensa": 0.905
+    "ataque": 1.147,
+    "defensa": 0.908
    },
    {
     "equipo": "Levante",
     "elo": 1584,
-    "ataque": 1.166,
-    "defensa": 0.96
+    "ataque": 1.165,
+    "defensa": 0.962
    },
    {
     "equipo": "Getafe",
-    "elo": 1580,
-    "ataque": 0.751,
-    "defensa": 0.717
+    "elo": 1582,
+    "ataque": 0.734,
+    "defensa": 0.703
    },
    {
     "equipo": "Osasuna",
     "elo": 1573,
-    "ataque": 1.068,
-    "defensa": 0.906
+    "ataque": 1.069,
+    "defensa": 0.908
    },
    {
     "equipo": "La Coruna",
     "elo": 1566,
     "ataque": 1.057,
-    "defensa": 0.963
+    "defensa": 0.964
    },
    {
     "equipo": "Malaga",
     "elo": 1509,
     "ataque": 1.073,
-    "defensa": 1.109
+    "defensa": 1.11
    }
   ],
   "Segunda": [
@@ -145,31 +145,31 @@
     "equipo": "Castellon",
     "elo": 1629,
     "ataque": 1.204,
-    "defensa": 0.865
+    "defensa": 0.864
    },
    {
     "equipo": "Almeria",
     "elo": 1623,
-    "ataque": 1.325,
-    "defensa": 1.077
+    "ataque": 1.326,
+    "defensa": 1.078
    },
    {
     "equipo": "Mallorca",
     "elo": 1592,
-    "ataque": 0.997,
-    "defensa": 0.769
+    "ataque": 0.998,
+    "defensa": 0.772
    },
    {
     "equipo": "Girona",
     "elo": 1589,
-    "ataque": 1.159,
-    "defensa": 0.877
+    "ataque": 1.157,
+    "defensa": 0.878
    },
    {
     "equipo": "Eibar",
     "elo": 1562,
-    "ataque": 1.004,
-    "defensa": 0.867
+    "ataque": 1.003,
+    "defensa": 0.866
    },
    {
     "equipo": "Las Palmas",
@@ -186,92 +186,92 @@
    {
     "equipo": "Granada",
     "elo": 1514,
-    "ataque": 1.012,
-    "defensa": 1.092
+    "ataque": 1.013,
+    "defensa": 1.094
    },
    {
     "equipo": "Cordoba",
     "elo": 1503,
-    "ataque": 1.165,
-    "defensa": 1.33
+    "ataque": 1.164,
+    "defensa": 1.328
    },
    {
     "equipo": "Oviedo",
-    "elo": 1495,
-    "ataque": 0.902,
-    "defensa": 1.01
+    "elo": 1492,
+    "ataque": 0.904,
+    "defensa": 1.027
    },
    {
     "equipo": "Sp Gijon",
     "elo": 1475,
-    "ataque": 0.919,
-    "defensa": 1.107
+    "ataque": 0.92,
+    "defensa": 1.106
    },
    {
     "equipo": "Albacete",
     "elo": 1464,
-    "ataque": 0.937,
-    "defensa": 1.181
+    "ataque": 0.934,
+    "defensa": 1.174
    },
    {
     "equipo": "Sabadell",
     "elo": 1461,
-    "ataque": 0.594,
-    "defensa": 0.775
+    "ataque": 0.593,
+    "defensa": 0.773
    },
    {
     "equipo": "Celta B",
-    "elo": 1453,
-    "ataque": 0.961,
-    "defensa": 1.556
+    "elo": 1456,
+    "ataque": 1.01,
+    "defensa": 1.559
    },
    {
     "equipo": "Valladolid",
     "elo": 1432,
-    "ataque": 0.888,
-    "defensa": 1.245
+    "ataque": 0.887,
+    "defensa": 1.244
    },
    {
     "equipo": "Tenerife",
     "elo": 1427,
-    "ataque": 0.736,
-    "defensa": 1.143
+    "ataque": 0.732,
+    "defensa": 1.144
    },
    {
     "equipo": "Leganes",
     "elo": 1423,
-    "ataque": 0.805,
-    "defensa": 1.102
+    "ataque": 0.806,
+    "defensa": 1.103
    },
    {
     "equipo": "Eldense",
     "elo": 1419,
-    "ataque": 0.861,
-    "defensa": 1.231
+    "ataque": 0.863,
+    "defensa": 1.227
    },
    {
     "equipo": "Andorra",
     "elo": 1411,
-    "ataque": 1.021,
-    "defensa": 1.358
+    "ataque": 1.022,
+    "defensa": 1.357
    },
    {
     "equipo": "Cadiz",
     "elo": 1382,
-    "ataque": 0.821,
-    "defensa": 1.195
+    "ataque": 0.82,
+    "defensa": 1.194
    },
    {
     "equipo": "Sociedad B",
     "elo": 1368,
     "ataque": 0.851,
-    "defensa": 1.41
+    "defensa": 1.408
    },
    {
     "equipo": "Ceuta",
     "elo": 1356,
     "ataque": 0.772,
-    "defensa": 1.589
+    "defensa": 1.586
    }
   ]
  }

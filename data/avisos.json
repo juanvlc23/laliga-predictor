@@ -1,42 +1,23 @@
 {
  "avisados": [
-  "2026-11-27|Leganes|Sabadell",
-  "2026-11-27|Levante|Santander",
-  "2026-11-28|Albacete|Tenerife",
-  "2026-11-28|Betis|Vallecano",
-  "2026-11-28|Eibar|Burgos",
-  "2026-11-28|Elche|Ath Madrid",
-  "2026-11-28|Eldense|Girona",
-  "2026-11-28|Las Palmas|Andorra",
-  "2026-11-28|Malaga|Ath Bilbao",
-  "2026-11-28|Real Madrid|Alaves",
-  "2026-11-28|Valladolid|Sociedad B",
-  "2026-11-29|Almeria|Sp Gijon",
-  "2026-11-29|Cadiz|Cordoba",
-  "2026-11-29|Celta|Villarreal",
-  "2026-11-29|Granada|Ceuta",
-  "2026-11-29|La Coruna|Barcelona",
-  "2026-11-29|Mallorca|Castellon",
-  "2026-11-29|Sociedad|Sevilla",
-  "2026-11-29|Valencia|Osasuna",
-  "2026-11-30|Espanol|Getafe",
-  "2026-11-30|Oviedo|Celta B"
+  "2026-12-02|Barcelona|Ath Madrid",
+  "2026-12-02|Sociedad|Real Madrid"
  ],
  "signos": {
-  "2026-11-30|Espanol|Getafe": {
-   "pick": "1",
+  "2026-12-02|Sociedad|Real Madrid": {
+   "pick": "2",
    "prob": {
-    "1": 0.4551,
-    "X": 0.2995,
-    "2": 0.2454
+    "1": 0.1617,
+    "X": 0.1811,
+    "2": 0.6572
    }
   },
-  "2026-11-30|Oviedo|Celta B": {
+  "2026-12-02|Barcelona|Ath Madrid": {
    "pick": "1",
    "prob": {
-    "1": 0.6206,
-    "X": 0.2177,
-    "2": 0.1617
+    "1": 0.6778,
+    "X": 0.1723,
+    "2": 0.1499
    }
   }
  }
