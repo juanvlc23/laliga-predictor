@@ -1,10 +1,10 @@
 {
  "meta": {
-  "actualizado": "2026-12-03T07:12:24Z",
+  "actualizado": "2026-12-04T01:04:17Z",
   "temporada": "2026/27",
-  "partidos_historico": 8732,
+  "partidos_historico": 8734,
   "ultimo_partido": {
-   "Primera": "2026-11-30",
+   "Primera": "2026-12-02",
    "Segunda": "2026-11-30"
   },
   "peso_modelo": {
@@ -17,132 +17,5 @@
    "leidas": null
   }
  },
- "partidos": [
-  {
-   "division": "Primera",
-   "fecha": "2026-12-02",
-   "hora": "18:00",
-   "local": "Sociedad",
-   "visitante": "Real Madrid",
-   "goles_esperados": [
-    1.17,
-    2.24
-   ],
-   "prob": {
-    "1": 0.1617,
-    "X": 0.1811,
-    "2": 0.6572
-   },
-   "prob_modelo": {
-    "1": 0.1879,
-    "X": 0.1983,
-    "2": 0.6138
-   },
-   "casas": {
-    "1": 0.1617,
-    "X": 0.1811,
-    "2": 0.6572
-   },
-   "cuotas_fuente": "football-data",
-   "cuotas_leidas": null,
-   "pick": "2",
-   "confianza": "media",
-   "doble_oportunidad": {
-    "pick": "X2",
-    "prob": 0.8383
-   },
-   "marcador_probable": "1-2",
-   "over_2_5": 0.6628,
-   "pleno": [
-    [
-     0.0341,
-     0.0726,
-     0.0827,
-     0.1202
-    ],
-    [
-     0.0374,
-     0.0877,
-     0.0969,
-     0.1409
-    ],
-    [
-     0.0226,
-     0.0507,
-     0.0568,
-     0.0826
-    ],
-    [
-     0.0122,
-     0.0273,
-     0.0306,
-     0.0445
-    ]
-   ],
-   "notas": []
-  },
-  {
-   "division": "Primera",
-   "fecha": "2026-12-02",
-   "hora": "20:30",
-   "local": "Barcelona",
-   "visitante": "Ath Madrid",
-   "goles_esperados": [
-    2.51,
-    1.25
-   ],
-   "prob": {
-    "1": 0.6778,
-    "X": 0.1723,
-    "2": 0.1499
-   },
-   "prob_modelo": {
-    "1": 0.6481,
-    "X": 0.1799,
-    "2": 0.172
-   },
-   "casas": {
-    "1": 0.6778,
-    "X": 0.1723,
-    "2": 0.1499
-   },
-   "cuotas_fuente": "football-data",
-   "cuotas_leidas": null,
-   "pick": "1",
-   "confianza": "media",
-   "doble_oportunidad": {
-    "pick": "1X",
-    "prob": 0.8501
-   },
-   "marcador_probable": "2-1",
-   "over_2_5": 0.7246,
-   "pleno": [
-    [
-     0.0243,
-     0.028,
-     0.0181,
-     0.0106
-    ],
-    [
-     0.0575,
-     0.074,
-     0.0455,
-     0.0267
-    ],
-    [
-     0.0735,
-     0.0917,
-     0.0572,
-     0.0335
-    ],
-    [
-     0.1319,
-     0.1646,
-     0.1027,
-     0.0602
-    ]
-   ],
-   "notas": []
-  }
- ]
+ "partidos": []
 }

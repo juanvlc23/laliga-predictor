@@ -3,22 +3,5 @@
   "2026-12-02|Barcelona|Ath Madrid",
   "2026-12-02|Sociedad|Real Madrid"
  ],
- "signos": {
-  "2026-12-02|Sociedad|Real Madrid": {
-   "pick": "2",
-   "prob": {
-    "1": 0.1617,
-    "X": 0.1811,
-    "2": 0.6572
-   }
-  },
-  "2026-12-02|Barcelona|Ath Madrid": {
-   "pick": "1",
-   "prob": {
-    "1": 0.6778,
-    "X": 0.1723,
-    "2": 0.1499
-   }
-  }
- }
+ "signos": {}
 }
