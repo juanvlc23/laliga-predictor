@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-04T22:00:01Z",
+  "actualizado": "2026-12-05T03:38:33Z",
   "temporada": "2026/27",
   "partidos_historico": 8734,
   "ultimo_partido": {
@@ -22,13 +22,13 @@
    {
     "equipo": "Barcelona",
     "elo": 1993,
-    "ataque": 2.751,
+    "ataque": 2.75,
     "defensa": 0.658
    },
    {
     "equipo": "Real Madrid",
     "elo": 1915,
-    "ataque": 2.02,
+    "ataque": 2.019,
     "defensa": 0.557
    },
    {
@@ -52,7 +52,7 @@
    {
     "equipo": "Ath Bilbao",
     "elo": 1643,
-    "ataque": 1.227,
+    "ataque": 1.226,
     "defensa": 0.772
    },
    {
@@ -64,7 +64,7 @@
    {
     "equipo": "Alaves",
     "elo": 1622,
-    "ataque": 1.156,
+    "ataque": 1.155,
     "defensa": 0.825
    },
    {
@@ -82,7 +82,7 @@
    {
     "equipo": "Sociedad",
     "elo": 1618,
-    "ataque": 1.402,
+    "ataque": 1.401,
     "defensa": 1.035
    },
    {
@@ -94,7 +94,7 @@
    {
     "equipo": "Santander",
     "elo": 1608,
-    "ataque": 1.433,
+    "ataque": 1.432,
     "defensa": 1.284
    },
    {
@@ -106,7 +106,7 @@
    {
     "equipo": "Elche",
     "elo": 1585,
-    "ataque": 1.148,
+    "ataque": 1.147,
     "defensa": 0.908
    },
    {
@@ -131,7 +131,7 @@
     "equipo": "La Coruna",
     "elo": 1566,
     "ataque": 1.057,
-    "defensa": 0.964
+    "defensa": 0.965
    },
    {
     "equipo": "Malaga",
@@ -157,7 +157,7 @@
     "equipo": "Mallorca",
     "elo": 1592,
     "ataque": 0.998,
-    "defensa": 0.771
+    "defensa": 0.772
    },
    {
     "equipo": "Girona",
