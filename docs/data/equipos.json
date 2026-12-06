@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-05T23:14:13Z",
+  "actualizado": "2026-12-06T15:37:41Z",
   "temporada": "2026/27",
   "partidos_historico": 8734,
   "ultimo_partido": {
@@ -82,7 +82,7 @@
    {
     "equipo": "Sociedad",
     "elo": 1618,
-    "ataque": 1.401,
+    "ataque": 1.402,
     "defensa": 1.035
    },
    {
@@ -131,7 +131,7 @@
     "equipo": "La Coruna",
     "elo": 1566,
     "ataque": 1.057,
-    "defensa": 0.965
+    "defensa": 0.964
    },
    {
     "equipo": "Malaga",
@@ -151,7 +151,7 @@
     "equipo": "Almeria",
     "elo": 1623,
     "ataque": 1.326,
-    "defensa": 1.079
+    "defensa": 1.078
    },
    {
     "equipo": "Mallorca",
@@ -216,7 +216,7 @@
    {
     "equipo": "Sabadell",
     "elo": 1461,
-    "ataque": 0.593,
+    "ataque": 0.594,
     "defensa": 0.773
    },
    {
