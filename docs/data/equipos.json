@@ -1,11 +1,11 @@
 {
  "meta": {
-  "actualizado": "2026-12-09T20:53:14Z",
+  "actualizado": "2026-12-10T14:27:24Z",
   "temporada": "2026/27",
-  "partidos_historico": 8755,
+  "partidos_historico": 8759,
   "ultimo_partido": {
    "Primera": "2026-12-07",
-   "Segunda": "2026-12-07"
+   "Segunda": "2026-12-09"
   },
   "peso_modelo": {
    "Primera": 0.0,
@@ -22,256 +22,256 @@
    {
     "equipo": "Barcelona",
     "elo": 1996,
-    "ataque": 2.758,
-    "defensa": 0.645
+    "ataque": 2.743,
+    "defensa": 0.644
    },
    {
     "equipo": "Real Madrid",
     "elo": 1910,
-    "ataque": 1.993,
+    "ataque": 1.982,
     "defensa": 0.547
    },
    {
     "equipo": "Ath Madrid",
     "elo": 1803,
-    "ataque": 1.75,
-    "defensa": 0.691
+    "ataque": 1.743,
+    "defensa": 0.69
    },
    {
     "equipo": "Betis",
-    "elo": 1748,
-    "ataque": 1.544,
-    "defensa": 0.81
+    "elo": 1747,
+    "ataque": 1.535,
+    "defensa": 0.811
    },
    {
     "equipo": "Villarreal",
     "elo": 1743,
-    "ataque": 1.675,
-    "defensa": 0.768
+    "ataque": 1.667,
+    "defensa": 0.769
    },
    {
     "equipo": "Ath Bilbao",
-    "elo": 1649,
-    "ataque": 1.22,
-    "defensa": 0.749
-   },
-   {
-    "equipo": "Vallecano",
-    "elo": 1641,
-    "ataque": 1.055,
-    "defensa": 0.766
+    "elo": 1667,
+    "ataque": 1.295,
+    "defensa": 0.736
    },
    {
     "equipo": "Valencia",
     "elo": 1637,
-    "ataque": 1.06,
+    "ataque": 1.054,
     "defensa": 0.814
    },
    {
     "equipo": "Sevilla",
     "elo": 1630,
-    "ataque": 1.334,
-    "defensa": 0.914
+    "ataque": 1.327,
+    "defensa": 0.913
+   },
+   {
+    "equipo": "Vallecano",
+    "elo": 1621,
+    "ataque": 1.032,
+    "defensa": 0.818
    },
    {
     "equipo": "Alaves",
     "elo": 1619,
-    "ataque": 1.172,
-    "defensa": 0.83
+    "ataque": 1.166,
+    "defensa": 0.829
    },
    {
     "equipo": "Celta",
-    "elo": 1617,
-    "ataque": 1.164,
-    "defensa": 0.763
+    "elo": 1616,
+    "ataque": 1.16,
+    "defensa": 0.764
    },
    {
     "equipo": "Sociedad",
     "elo": 1611,
-    "ataque": 1.386,
-    "defensa": 1.028
+    "ataque": 1.378,
+    "defensa": 1.027
    },
    {
     "equipo": "Santander",
     "elo": 1595,
-    "ataque": 1.411,
-    "defensa": 1.292
+    "ataque": 1.409,
+    "defensa": 1.294
    },
    {
     "equipo": "Espanol",
     "elo": 1591,
-    "ataque": 0.998,
-    "defensa": 0.771
+    "ataque": 0.993,
+    "defensa": 0.77
    },
    {
     "equipo": "Osasuna",
     "elo": 1586,
-    "ataque": 1.075,
-    "defensa": 0.873
+    "ataque": 1.07,
+    "defensa": 0.872
    },
    {
     "equipo": "La Coruna",
     "elo": 1579,
     "ataque": 1.059,
-    "defensa": 0.942
+    "defensa": 0.943
    },
    {
     "equipo": "Levante",
     "elo": 1577,
-    "ataque": 1.162,
+    "ataque": 1.158,
     "defensa": 0.96
    },
    {
     "equipo": "Elche",
-    "elo": 1572,
-    "ataque": 1.12,
+    "elo": 1571,
+    "ataque": 1.116,
     "defensa": 0.904
    },
    {
     "equipo": "Getafe",
     "elo": 1563,
-    "ataque": 0.711,
+    "ataque": 0.707,
     "defensa": 0.723
    },
    {
     "equipo": "Malaga",
-    "elo": 1498,
+    "elo": 1499,
     "ataque": 1.069,
-    "defensa": 1.181
+    "defensa": 1.18
    }
   ],
   "Segunda": [
    {
     "equipo": "Castellon",
-    "elo": 1641,
-    "ataque": 1.207,
-    "defensa": 0.846
+    "elo": 1650,
+    "ataque": 1.218,
+    "defensa": 0.829
    },
    {
     "equipo": "Almeria",
     "elo": 1611,
-    "ataque": 1.305,
-    "defensa": 1.088
-   },
-   {
-    "equipo": "Mallorca",
-    "elo": 1600,
-    "ataque": 0.985,
-    "defensa": 0.748
+    "ataque": 1.308,
+    "defensa": 1.089
    },
    {
     "equipo": "Girona",
     "elo": 1595,
-    "ataque": 1.151,
+    "ataque": 1.15,
     "defensa": 0.858
    },
    {
+    "equipo": "Mallorca",
+    "elo": 1586,
+    "ataque": 0.955,
+    "defensa": 0.747
+   },
+   {
     "equipo": "Eibar",
-    "elo": 1561,
-    "ataque": 0.987,
-    "defensa": 0.856
+    "elo": 1552,
+    "ataque": 0.975,
+    "defensa": 0.867
    },
    {
     "equipo": "Burgos",
     "elo": 1539,
-    "ataque": 0.866,
-    "defensa": 0.925
+    "ataque": 0.867,
+    "defensa": 0.926
    },
    {
     "equipo": "Las Palmas",
     "elo": 1536,
     "ataque": 1.027,
-    "defensa": 1.053
+    "defensa": 1.055
    },
    {
     "equipo": "Cordoba",
     "elo": 1520,
-    "ataque": 1.204,
-    "defensa": 1.332
+    "ataque": 1.205,
+    "defensa": 1.334
    },
    {
     "equipo": "Granada",
-    "elo": 1515,
-    "ataque": 0.991,
-    "defensa": 1.07
+    "elo": 1494,
+    "ataque": 0.967,
+    "defensa": 1.094
    },
    {
     "equipo": "Oviedo",
     "elo": 1482,
-    "ataque": 0.877,
-    "defensa": 1.014
+    "ataque": 0.876,
+    "defensa": 1.015
    },
    {
     "equipo": "Sp Gijon",
     "elo": 1474,
-    "ataque": 0.898,
+    "ataque": 0.899,
     "defensa": 1.092
    },
    {
     "equipo": "Albacete",
     "elo": 1462,
-    "ataque": 0.908,
+    "ataque": 0.909,
     "defensa": 1.158
    },
    {
     "equipo": "Sabadell",
     "elo": 1462,
-    "ataque": 0.566,
-    "defensa": 0.738
+    "ataque": 0.568,
+    "defensa": 0.739
    },
    {
     "equipo": "Celta B",
     "elo": 1448,
-    "ataque": 0.965,
+    "ataque": 0.969,
     "defensa": 1.534
    },
    {
     "equipo": "Tenerife",
-    "elo": 1425,
-    "ataque": 0.728,
-    "defensa": 1.154
+    "elo": 1446,
+    "ataque": 0.763,
+    "defensa": 1.103
+   },
+   {
+    "equipo": "Andorra",
+    "elo": 1435,
+    "ataque": 1.011,
+    "defensa": 1.306
    },
    {
     "equipo": "Valladolid",
     "elo": 1425,
     "ataque": 0.873,
-    "defensa": 1.247
-   },
-   {
-    "equipo": "Andorra",
-    "elo": 1422,
-    "ataque": 1.011,
-    "defensa": 1.338
+    "defensa": 1.249
    },
    {
     "equipo": "Eldense",
     "elo": 1421,
-    "ataque": 0.862,
-    "defensa": 1.229
+    "ataque": 0.864,
+    "defensa": 1.228
    },
    {
     "equipo": "Leganes",
     "elo": 1409,
-    "ataque": 0.786,
-    "defensa": 1.116
+    "ataque": 0.787,
+    "defensa": 1.117
    },
    {
     "equipo": "Sociedad B",
     "elo": 1383,
-    "ataque": 0.866,
-    "defensa": 1.392
+    "ataque": 0.867,
+    "defensa": 1.393
    },
    {
     "equipo": "Cadiz",
     "elo": 1378,
     "ataque": 0.858,
-    "defensa": 1.256
+    "defensa": 1.258
    },
    {
     "equipo": "Ceuta",
     "elo": 1357,
-    "ataque": 0.745,
-    "defensa": 1.556
+    "ataque": 0.746,
+    "defensa": 1.557
    }
   ]
  }
