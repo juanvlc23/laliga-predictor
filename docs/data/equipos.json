@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-10T14:27:24Z",
+  "actualizado": "2026-12-11T08:04:09Z",
   "temporada": "2026/27",
   "partidos_historico": 8759,
   "ultimo_partido": {
@@ -40,7 +40,7 @@
    {
     "equipo": "Betis",
     "elo": 1747,
-    "ataque": 1.535,
+    "ataque": 1.534,
     "defensa": 0.811
    },
    {
@@ -64,7 +64,7 @@
    {
     "equipo": "Sevilla",
     "elo": 1630,
-    "ataque": 1.327,
+    "ataque": 1.326,
     "defensa": 0.913
    },
    {
@@ -77,7 +77,7 @@
     "equipo": "Alaves",
     "elo": 1619,
     "ataque": 1.166,
-    "defensa": 0.829
+    "defensa": 0.83
    },
    {
     "equipo": "Celta",
@@ -107,7 +107,7 @@
     "equipo": "Osasuna",
     "elo": 1586,
     "ataque": 1.07,
-    "defensa": 0.872
+    "defensa": 0.873
    },
    {
     "equipo": "La Coruna",
@@ -217,7 +217,7 @@
     "equipo": "Sabadell",
     "elo": 1462,
     "ataque": 0.568,
-    "defensa": 0.739
+    "defensa": 0.738
    },
    {
     "equipo": "Celta B",
@@ -265,7 +265,7 @@
     "equipo": "Cadiz",
     "elo": 1378,
     "ataque": 0.858,
-    "defensa": 1.258
+    "defensa": 1.257
    },
    {
     "equipo": "Ceuta",
