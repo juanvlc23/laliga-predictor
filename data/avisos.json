@@ -1,8 +1,195 @@
 {
  "avisados": [
-  "2026-12-09|Andorra|Mallorca",
-  "2026-12-09|Castellon|Eibar",
-  "2026-12-09|Granada|Tenerife"
+  "2026-12-11|Almeria|Albacete",
+  "2026-12-11|Elche|Sevilla",
+  "2026-12-12|Betis|Santander",
+  "2026-12-12|Cadiz|Sabadell",
+  "2026-12-12|Las Palmas|Celta B",
+  "2026-12-12|Leganes|Ceuta",
+  "2026-12-12|Levante|Alaves",
+  "2026-12-12|Malaga|Barcelona",
+  "2026-12-12|Oviedo|Sociedad B",
+  "2026-12-12|Villarreal|Vallecano",
+  "2026-12-13|Ath Madrid|Valencia",
+  "2026-12-13|Cordoba|Castellon",
+  "2026-12-13|Eibar|Sp Gijon",
+  "2026-12-13|Granada|Girona",
+  "2026-12-13|La Coruna|Ath Bilbao",
+  "2026-12-13|Mallorca|Burgos",
+  "2026-12-13|Real Madrid|Osasuna",
+  "2026-12-13|Sociedad|Getafe",
+  "2026-12-13|Valladolid|Tenerife",
+  "2026-12-14|Eldense|Andorra",
+  "2026-12-14|Espanol|Celta"
  ],
- "signos": {}
+ "signos": {
+  "2026-12-11|Elche|Sevilla": {
+   "pick": "2",
+   "prob": {
+    "1": 0.2438,
+    "X": 0.2674,
+    "2": 0.4888
+   }
+  },
+  "2026-12-12|Levante|Alaves": {
+   "pick": "1",
+   "prob": {
+    "1": 0.3585,
+    "X": 0.2829,
+    "2": 0.3585
+   }
+  },
+  "2026-12-12|Villarreal|Vallecano": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5757,
+    "X": 0.2256,
+    "2": 0.1988
+   }
+  },
+  "2026-12-12|Malaga|Barcelona": {
+   "pick": "2",
+   "prob": {
+    "1": 0.0558,
+    "X": 0.0932,
+    "2": 0.851
+   }
+  },
+  "2026-12-12|Betis|Santander": {
+   "pick": "1",
+   "prob": {
+    "1": 0.6602,
+    "X": 0.182,
+    "2": 0.1578
+   }
+  },
+  "2026-12-13|Ath Madrid|Valencia": {
+   "pick": "1",
+   "prob": {
+    "1": 0.7156,
+    "X": 0.1793,
+    "2": 0.1051
+   }
+  },
+  "2026-12-13|La Coruna|Ath Bilbao": {
+   "pick": "2",
+   "prob": {
+    "1": 0.2868,
+    "X": 0.2783,
+    "2": 0.4349
+   }
+  },
+  "2026-12-13|Sociedad|Getafe": {
+   "pick": "1",
+   "prob": {
+    "1": 0.6134,
+    "X": 0.2251,
+    "2": 0.1615
+   }
+  },
+  "2026-12-13|Real Madrid|Osasuna": {
+   "pick": "1",
+   "prob": {
+    "1": 0.838,
+    "X": 0.1038,
+    "2": 0.0582
+   }
+  },
+  "2026-12-14|Espanol|Celta": {
+   "pick": "1",
+   "prob": {
+    "1": 0.3676,
+    "X": 0.2976,
+    "2": 0.3348
+   }
+  },
+  "2026-12-11|Almeria|Albacete": {
+   "pick": "1",
+   "prob": {
+    "1": 0.4881,
+    "X": 0.2563,
+    "2": 0.2556
+   }
+  },
+  "2026-12-12|Leganes|Ceuta": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5071,
+    "X": 0.26,
+    "2": 0.2329
+   }
+  },
+  "2026-12-12|Cadiz|Sabadell": {
+   "pick": "2",
+   "prob": {
+    "1": 0.3384,
+    "X": 0.3046,
+    "2": 0.357
+   }
+  },
+  "2026-12-12|Oviedo|Sociedad B": {
+   "pick": "1",
+   "prob": {
+    "1": 0.4884,
+    "X": 0.2655,
+    "2": 0.2462
+   }
+  },
+  "2026-12-12|Las Palmas|Celta B": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5847,
+    "X": 0.228,
+    "2": 0.1873
+   }
+  },
+  "2026-12-13|Eibar|Sp Gijon": {
+   "pick": "1",
+   "prob": {
+    "1": 0.4832,
+    "X": 0.2726,
+    "2": 0.2442
+   }
+  },
+  "2026-12-13|Granada|Girona": {
+   "pick": "2",
+   "prob": {
+    "1": 0.3329,
+    "X": 0.2886,
+    "2": 0.3785
+   }
+  },
+  "2026-12-13|Cordoba|Castellon": {
+   "pick": "2",
+   "prob": {
+    "1": 0.3608,
+    "X": 0.2557,
+    "2": 0.3835
+   }
+  },
+  "2026-12-13|Mallorca|Burgos": {
+   "pick": "1",
+   "prob": {
+    "1": 0.54,
+    "X": 0.27,
+    "2": 0.1901
+   }
+  },
+  "2026-12-13|Valladolid|Tenerife": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5027,
+    "X": 0.2715,
+    "2": 0.2259
+   }
+  },
+  "2026-12-14|Eldense|Andorra": {
+   "pick": "1",
+   "prob": {
+    "1": 0.3901,
+    "X": 0.2862,
+    "2": 0.3237
+   }
+  }
+ }
 }

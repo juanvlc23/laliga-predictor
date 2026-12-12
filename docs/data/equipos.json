@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-11T08:04:09Z",
+  "actualizado": "2026-12-12T01:30:07Z",
   "temporada": "2026/27",
   "partidos_historico": 8759,
   "ultimo_partido": {
@@ -34,7 +34,7 @@
    {
     "equipo": "Ath Madrid",
     "elo": 1803,
-    "ataque": 1.743,
+    "ataque": 1.742,
     "defensa": 0.69
    },
    {
@@ -58,7 +58,7 @@
    {
     "equipo": "Valencia",
     "elo": 1637,
-    "ataque": 1.054,
+    "ataque": 1.053,
     "defensa": 0.814
    },
    {
@@ -70,14 +70,14 @@
    {
     "equipo": "Vallecano",
     "elo": 1621,
-    "ataque": 1.032,
+    "ataque": 1.031,
     "defensa": 0.818
    },
    {
     "equipo": "Alaves",
     "elo": 1619,
     "ataque": 1.166,
-    "defensa": 0.83
+    "defensa": 0.829
    },
    {
     "equipo": "Celta",
@@ -217,7 +217,7 @@
     "equipo": "Sabadell",
     "elo": 1462,
     "ataque": 0.568,
-    "defensa": 0.738
+    "defensa": 0.739
    },
    {
     "equipo": "Celta B",
