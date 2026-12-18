@@ -1,26 +1,195 @@
 {
  "avisados": [
-  "2026-12-11|Almeria|Albacete",
-  "2026-12-11|Elche|Sevilla",
-  "2026-12-12|Betis|Santander",
-  "2026-12-12|Cadiz|Sabadell",
-  "2026-12-12|Las Palmas|Celta B",
-  "2026-12-12|Leganes|Ceuta",
-  "2026-12-12|Levante|Alaves",
-  "2026-12-12|Malaga|Barcelona",
-  "2026-12-12|Oviedo|Sociedad B",
-  "2026-12-12|Villarreal|Vallecano",
-  "2026-12-13|Ath Madrid|Valencia",
-  "2026-12-13|Cordoba|Castellon",
-  "2026-12-13|Eibar|Sp Gijon",
-  "2026-12-13|Granada|Girona",
-  "2026-12-13|La Coruna|Ath Bilbao",
-  "2026-12-13|Mallorca|Burgos",
-  "2026-12-13|Real Madrid|Osasuna",
-  "2026-12-13|Sociedad|Getafe",
-  "2026-12-13|Valladolid|Tenerife",
-  "2026-12-14|Eldense|Andorra",
-  "2026-12-14|Espanol|Celta"
+  "2026-12-19|Almeria|Valladolid",
+  "2026-12-19|Barcelona|Sociedad",
+  "2026-12-19|Burgos|Girona",
+  "2026-12-19|Ceuta|Eibar",
+  "2026-12-19|Osasuna|Villarreal",
+  "2026-12-19|Sabadell|Las Palmas",
+  "2026-12-19|Sevilla|Santander",
+  "2026-12-19|Sociedad B|Cordoba",
+  "2026-12-19|Valencia|Espanol",
+  "2026-12-20|Alaves|Elche",
+  "2026-12-20|Albacete|Mallorca",
+  "2026-12-20|Andorra|Cadiz",
+  "2026-12-20|Castellon|Granada",
+  "2026-12-20|Celta|Ath Madrid",
+  "2026-12-20|Getafe|Levante",
+  "2026-12-20|La Coruna|Real Madrid",
+  "2026-12-20|Sp Gijon|Leganes",
+  "2026-12-20|Tenerife|Oviedo",
+  "2026-12-20|Vallecano|Malaga",
+  "2026-12-21|Ath Bilbao|Betis",
+  "2026-12-21|Celta B|Eldense"
  ],
- "signos": {}
+ "signos": {
+  "2026-12-19|Sevilla|Santander": {
+   "pick": "1",
+   "prob": {
+    "1": 0.6132,
+    "X": 0.2071,
+    "2": 0.1797
+   }
+  },
+  "2026-12-19|Valencia|Espanol": {
+   "pick": "1",
+   "prob": {
+    "1": 0.436,
+    "X": 0.2858,
+    "2": 0.2782
+   }
+  },
+  "2026-12-19|Osasuna|Villarreal": {
+   "pick": "2",
+   "prob": {
+    "1": 0.3035,
+    "X": 0.2664,
+    "2": 0.4301
+   }
+  },
+  "2026-12-19|Barcelona|Sociedad": {
+   "pick": "1",
+   "prob": {
+    "1": 0.8401,
+    "X": 0.0947,
+    "2": 0.0653
+   }
+  },
+  "2026-12-20|Vallecano|Malaga": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5976,
+    "X": 0.2234,
+    "2": 0.179
+   }
+  },
+  "2026-12-20|Celta|Ath Madrid": {
+   "pick": "2",
+   "prob": {
+    "1": 0.236,
+    "X": 0.267,
+    "2": 0.497
+   }
+  },
+  "2026-12-20|Alaves|Elche": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5281,
+    "X": 0.2583,
+    "2": 0.2136
+   }
+  },
+  "2026-12-20|Getafe|Levante": {
+   "pick": "1",
+   "prob": {
+    "1": 0.3936,
+    "X": 0.2993,
+    "2": 0.3071
+   }
+  },
+  "2026-12-20|La Coruna|Real Madrid": {
+   "pick": "2",
+   "prob": {
+    "1": 0.0911,
+    "X": 0.1423,
+    "2": 0.7666
+   }
+  },
+  "2026-12-21|Ath Bilbao|Betis": {
+   "pick": "1",
+   "prob": {
+    "1": 0.491,
+    "X": 0.2521,
+    "2": 0.2569
+   }
+  },
+  "2026-12-19|Sabadell|Las Palmas": {
+   "pick": "1",
+   "prob": {
+    "1": 0.4851,
+    "X": 0.2762,
+    "2": 0.2388
+   }
+  },
+  "2026-12-19|Ceuta|Eibar": {
+   "pick": "2",
+   "prob": {
+    "1": 0.2748,
+    "X": 0.2699,
+    "2": 0.4553
+   }
+  },
+  "2026-12-19|Burgos|Girona": {
+   "pick": "2",
+   "prob": {
+    "1": 0.3336,
+    "X": 0.2902,
+    "2": 0.3762
+   }
+  },
+  "2026-12-19|Sociedad B|Cordoba": {
+   "pick": "2",
+   "prob": {
+    "1": 0.3271,
+    "X": 0.2489,
+    "2": 0.424
+   }
+  },
+  "2026-12-19|Almeria|Valladolid": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5111,
+    "X": 0.2506,
+    "2": 0.2382
+   }
+  },
+  "2026-12-20|Albacete|Mallorca": {
+   "pick": "1",
+   "prob": {
+    "1": 0.3764,
+    "X": 0.2885,
+    "2": 0.335
+   }
+  },
+  "2026-12-20|Tenerife|Oviedo": {
+   "pick": "1",
+   "prob": {
+    "1": 0.4174,
+    "X": 0.2997,
+    "2": 0.283
+   }
+  },
+  "2026-12-20|Andorra|Cadiz": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5703,
+    "X": 0.2423,
+    "2": 0.1874
+   }
+  },
+  "2026-12-20|Sp Gijon|Leganes": {
+   "pick": "1",
+   "prob": {
+    "1": 0.4736,
+    "X": 0.2813,
+    "2": 0.2451
+   }
+  },
+  "2026-12-20|Castellon|Granada": {
+   "pick": "1",
+   "prob": {
+    "1": 0.6636,
+    "X": 0.1999,
+    "2": 0.1365
+   }
+  },
+  "2026-12-21|Celta B|Eldense": {
+   "pick": "2",
+   "prob": {
+    "1": 0.3583,
+    "X": 0.282,
+    "2": 0.3597
+   }
+  }
+ }
 }
