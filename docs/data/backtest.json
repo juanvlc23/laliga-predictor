@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-20T12:10:42Z",
+  "actualizado": "2026-12-20T20:34:29Z",
   "temporada": "2026/27",
   "partidos_historico": 8780,
   "ultimo_partido": {
@@ -34,7 +34,7 @@
      "partidos": 922,
      "aciertos": 489,
      "acierto": 0.5303687635574837,
-     "logloss": 0.9745144359648831,
+     "logloss": 0.974514436089518,
      "acierto_doble": 0.7635574837310195,
      "por_confianza": [
       {
@@ -63,7 +63,7 @@
      "partidos": 922,
      "aciertos": 489,
      "acierto": 0.5303687635574837,
-     "logloss": 0.9745144359648831,
+     "logloss": 0.974514436089518,
      "acierto_doble": 0.7635574837310195,
      "por_confianza": [
       {
@@ -159,7 +159,7 @@
       "partidos": 380,
       "aciertos": 200,
       "acierto": 0.5263157894736842,
-      "logloss": 0.9762646663787617,
+      "logloss": 0.9762646665020718,
       "acierto_doble": 0.7921052631578948,
       "por_confianza": [
        {
@@ -188,7 +188,7 @@
       "partidos": 380,
       "aciertos": 200,
       "acierto": 0.5263157894736842,
-      "logloss": 0.9762646663787617,
+      "logloss": 0.9762646665020718,
       "acierto_doble": 0.7921052631578948,
       "por_confianza": [
        {
@@ -283,7 +283,7 @@
       "partidos": 380,
       "aciertos": 205,
       "acierto": 0.5394736842105263,
-      "logloss": 0.9772123480905086,
+      "logloss": 0.9772123482177781,
       "acierto_doble": 0.7394736842105263,
       "por_confianza": [
        {
@@ -312,7 +312,7 @@
       "partidos": 380,
       "aciertos": 205,
       "acierto": 0.5394736842105263,
-      "logloss": 0.9772123480905086,
+      "logloss": 0.9772123482177781,
       "acierto_doble": 0.7394736842105263,
       "por_confianza": [
        {
@@ -407,7 +407,7 @@
       "partidos": 162,
       "aciertos": 84,
       "acierto": 0.5185185185185185,
-      "logloss": 0.9640805213660456,
+      "logloss": 0.9640805214876103,
       "acierto_doble": 0.7530864197530864,
       "por_confianza": [
        {
@@ -436,7 +436,7 @@
       "partidos": 162,
       "aciertos": 84,
       "acierto": 0.5185185185185185,
-      "logloss": 0.9640805213660456,
+      "logloss": 0.9640805214876103,
       "acierto_doble": 0.7530864197530864,
       "por_confianza": [
        {
@@ -534,7 +534,7 @@
      "partidos": 1114,
      "aciertos": 528,
      "acierto": 0.473967684021544,
-     "logloss": 1.0427233744385147,
+     "logloss": 1.042723374309106,
      "acierto_doble": 0.7468581687612208,
      "por_confianza": [
       {
@@ -563,7 +563,7 @@
      "partidos": 1114,
      "aciertos": 528,
      "acierto": 0.473967684021544,
-     "logloss": 1.0427233744385147,
+     "logloss": 1.042723374309106,
      "acierto_doble": 0.7468581687612208,
      "por_confianza": [
       {
@@ -659,7 +659,7 @@
       "partidos": 459,
       "aciertos": 223,
       "acierto": 0.485838779956427,
-      "logloss": 1.0408796158091862,
+      "logloss": 1.040879615795352,
       "acierto_doble": 0.7320261437908496,
       "por_confianza": [
        {
@@ -688,7 +688,7 @@
       "partidos": 459,
       "aciertos": 223,
       "acierto": 0.485838779956427,
-      "logloss": 1.0408796158091862,
+      "logloss": 1.040879615795352,
       "acierto_doble": 0.7320261437908496,
       "por_confianza": [
        {
@@ -783,7 +783,7 @@
       "partidos": 459,
       "aciertos": 210,
       "acierto": 0.45751633986928103,
-      "logloss": 1.0585084162065397,
+      "logloss": 1.0585084158828157,
       "acierto_doble": 0.7320261437908496,
       "por_confianza": [
        {
@@ -812,7 +812,7 @@
       "partidos": 459,
       "aciertos": 210,
       "acierto": 0.45751633986928103,
-      "logloss": 1.0585084162065397,
+      "logloss": 1.0585084158828157,
       "acierto_doble": 0.7320261437908496,
       "por_confianza": [
        {
@@ -907,7 +907,7 @@
       "partidos": 196,
       "aciertos": 95,
       "acierto": 0.4846938775510204,
-      "logloss": 1.0100751654555475,
+      "logloss": 1.0100751655105369,
       "acierto_doble": 0.8163265306122449,
       "por_confianza": [
        {
@@ -936,7 +936,7 @@
       "partidos": 196,
       "aciertos": 95,
       "acierto": 0.4846938775510204,
-      "logloss": 1.0100751654555475,
+      "logloss": 1.0100751655105369,
       "acierto_doble": 0.8163265306122449,
       "por_confianza": [
        {
