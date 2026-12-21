@@ -1,11 +1,11 @@
 {
  "meta": {
-  "actualizado": "2026-12-21T15:11:57Z",
+  "actualizado": "2026-12-21T23:33:52Z",
   "temporada": "2026/27",
-  "partidos_historico": 8780,
+  "partidos_historico": 8801,
   "ultimo_partido": {
-   "Primera": "2026-12-14",
-   "Segunda": "2026-12-14"
+   "Primera": "2026-12-21",
+   "Segunda": "2026-12-21"
   },
   "peso_modelo": {
    "Primera": 0.0,
