@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-20T20:34:29Z",
+  "actualizado": "2026-12-21T15:11:57Z",
   "temporada": "2026/27",
   "partidos_historico": 8780,
   "ultimo_partido": {
@@ -22,19 +22,19 @@
    {
     "equipo": "Barcelona",
     "elo": 1999,
-    "ataque": 2.79,
+    "ataque": 2.791,
     "defensa": 0.625
    },
    {
     "equipo": "Real Madrid",
     "elo": 1914,
-    "ataque": 2.034,
-    "defensa": 0.535
+    "ataque": 2.033,
+    "defensa": 0.536
    },
    {
     "equipo": "Ath Madrid",
     "elo": 1797,
-    "ataque": 1.739,
+    "ataque": 1.738,
     "defensa": 0.698
    },
    {
@@ -119,7 +119,7 @@
     "equipo": "Levante",
     "elo": 1576,
     "ataque": 1.192,
-    "defensa": 0.983
+    "defensa": 0.984
    },
    {
     "equipo": "Elche",
@@ -162,7 +162,7 @@
    {
     "equipo": "Mallorca",
     "elo": 1593,
-    "ataque": 0.946,
+    "ataque": 0.945,
     "defensa": 0.733
    },
    {
@@ -234,13 +234,13 @@
    {
     "equipo": "Tenerife",
     "elo": 1437,
-    "ataque": 0.762,
-    "defensa": 1.12
+    "ataque": 0.761,
+    "defensa": 1.119
    },
    {
     "equipo": "Valladolid",
     "elo": 1434,
-    "ataque": 0.887,
+    "ataque": 0.886,
     "defensa": 1.25
    },
    {
