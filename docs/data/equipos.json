@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-21T23:33:52Z",
+  "actualizado": "2026-12-22T13:57:19Z",
   "temporada": "2026/27",
   "partidos_historico": 8801,
   "ultimo_partido": {
@@ -34,8 +34,8 @@
    {
     "equipo": "Ath Madrid",
     "elo": 1808,
-    "ataque": 1.756,
-    "defensa": 0.682
+    "ataque": 1.757,
+    "defensa": 0.683
    },
    {
     "equipo": "Villarreal",
@@ -58,8 +58,8 @@
    {
     "equipo": "Sevilla",
     "elo": 1644,
-    "ataque": 1.327,
-    "defensa": 0.862
+    "ataque": 1.328,
+    "defensa": 0.863
    },
    {
     "equipo": "Alaves",
@@ -76,7 +76,7 @@
    {
     "equipo": "Vallecano",
     "elo": 1619,
-    "ataque": 1.045,
+    "ataque": 1.044,
     "defensa": 0.827
    },
    {
@@ -95,7 +95,7 @@
     "equipo": "Celta",
     "elo": 1607,
     "ataque": 1.133,
-    "defensa": 0.761
+    "defensa": 0.762
    },
    {
     "equipo": "Santander",
@@ -150,7 +150,7 @@
    {
     "equipo": "Mallorca",
     "elo": 1592,
-    "ataque": 0.942,
+    "ataque": 0.941,
     "defensa": 0.733
    },
    {
@@ -253,7 +253,7 @@
     "equipo": "Leganes",
     "elo": 1395,
     "ataque": 0.79,
-    "defensa": 1.184
+    "defensa": 1.183
    },
    {
     "equipo": "Sociedad B",
