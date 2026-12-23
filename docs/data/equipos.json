@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-22T21:56:41Z",
+  "actualizado": "2026-12-23T13:44:30Z",
   "temporada": "2026/27",
   "partidos_historico": 8801,
   "ultimo_partido": {
@@ -22,13 +22,13 @@
    {
     "equipo": "Barcelona",
     "elo": 2002,
-    "ataque": 2.774,
+    "ataque": 2.773,
     "defensa": 0.609
    },
    {
     "equipo": "Real Madrid",
     "elo": 1920,
-    "ataque": 2.058,
+    "ataque": 2.057,
     "defensa": 0.524
    },
    {
@@ -217,7 +217,7 @@
     "equipo": "Albacete",
     "elo": 1470,
     "ataque": 0.937,
-    "defensa": 1.177
+    "defensa": 1.176
    },
    {
     "equipo": "Valladolid",
