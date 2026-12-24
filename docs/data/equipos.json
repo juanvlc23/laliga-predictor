@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-23T21:55:59Z",
+  "actualizado": "2026-12-24T06:01:27Z",
   "temporada": "2026/27",
   "partidos_historico": 8801,
   "ultimo_partido": {
@@ -71,7 +71,7 @@
     "equipo": "Valencia",
     "elo": 1623,
     "ataque": 1.058,
-    "defensa": 0.825
+    "defensa": 0.826
    },
    {
     "equipo": "Vallecano",
@@ -124,7 +124,7 @@
    {
     "equipo": "Getafe",
     "elo": 1562,
-    "ataque": 0.683,
+    "ataque": 0.682,
     "defensa": 0.711
    },
    {
@@ -241,7 +241,7 @@
     "equipo": "Celta B",
     "elo": 1433,
     "ataque": 0.934,
-    "defensa": 1.553
+    "defensa": 1.552
    },
    {
     "equipo": "Eldense",
