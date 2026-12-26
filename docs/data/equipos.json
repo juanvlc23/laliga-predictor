@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-25T23:58:47Z",
+  "actualizado": "2026-12-26T05:59:24Z",
   "temporada": "2026/27",
   "partidos_historico": 8801,
   "ultimo_partido": {
@@ -28,7 +28,7 @@
    {
     "equipo": "Real Madrid",
     "elo": 1920,
-    "ataque": 2.057,
+    "ataque": 2.056,
     "defensa": 0.524
    },
    {
@@ -118,8 +118,8 @@
    {
     "equipo": "Levante",
     "elo": 1568,
-    "ataque": 1.174,
-    "defensa": 0.982
+    "ataque": 1.173,
+    "defensa": 0.983
    },
    {
     "equipo": "Getafe",
