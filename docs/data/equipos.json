@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-26T20:51:12Z",
+  "actualizado": "2026-12-27T13:11:52Z",
   "temporada": "2026/27",
   "partidos_historico": 8801,
   "ultimo_partido": {
@@ -28,7 +28,7 @@
    {
     "equipo": "Real Madrid",
     "elo": 1920,
-    "ataque": 2.056,
+    "ataque": 2.057,
     "defensa": 0.524
    },
    {
@@ -58,7 +58,7 @@
    {
     "equipo": "Sevilla",
     "elo": 1644,
-    "ataque": 1.328,
+    "ataque": 1.327,
     "defensa": 0.863
    },
    {
@@ -113,7 +113,7 @@
     "equipo": "Osasuna",
     "elo": 1572,
     "ataque": 1.052,
-    "defensa": 0.92
+    "defensa": 0.921
    },
    {
     "equipo": "Levante",
@@ -241,7 +241,7 @@
     "equipo": "Celta B",
     "elo": 1433,
     "ataque": 0.934,
-    "defensa": 1.552
+    "defensa": 1.553
    },
    {
     "equipo": "Eldense",
