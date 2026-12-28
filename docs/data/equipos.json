@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-27T21:26:46Z",
+  "actualizado": "2026-12-28T16:33:16Z",
   "temporada": "2026/27",
   "partidos_historico": 8801,
   "ultimo_partido": {
@@ -22,25 +22,25 @@
    {
     "equipo": "Barcelona",
     "elo": 2002,
-    "ataque": 2.773,
+    "ataque": 2.772,
     "defensa": 0.609
    },
    {
     "equipo": "Real Madrid",
     "elo": 1920,
-    "ataque": 2.057,
+    "ataque": 2.056,
     "defensa": 0.524
    },
    {
     "equipo": "Ath Madrid",
     "elo": 1808,
-    "ataque": 1.757,
+    "ataque": 1.756,
     "defensa": 0.683
    },
    {
     "equipo": "Villarreal",
     "elo": 1761,
-    "ataque": 1.695,
+    "ataque": 1.694,
     "defensa": 0.745
    },
    {
@@ -52,7 +52,7 @@
    {
     "equipo": "Ath Bilbao",
     "elo": 1677,
-    "ataque": 1.298,
+    "ataque": 1.297,
     "defensa": 0.726
    },
    {
@@ -70,7 +70,7 @@
    {
     "equipo": "Valencia",
     "elo": 1623,
-    "ataque": 1.058,
+    "ataque": 1.057,
     "defensa": 0.826
    },
    {
@@ -82,19 +82,19 @@
    {
     "equipo": "Sociedad",
     "elo": 1618,
-    "ataque": 1.374,
+    "ataque": 1.373,
     "defensa": 0.994
    },
    {
     "equipo": "Espanol",
     "elo": 1610,
-    "ataque": 1.013,
+    "ataque": 1.012,
     "defensa": 0.744
    },
    {
     "equipo": "Celta",
     "elo": 1607,
-    "ataque": 1.133,
+    "ataque": 1.132,
     "defensa": 0.762
    },
    {
@@ -210,7 +210,7 @@
    {
     "equipo": "Sabadell",
     "elo": 1472,
-    "ataque": 0.666,
+    "ataque": 0.667,
     "defensa": 0.808
    },
    {
@@ -241,7 +241,7 @@
     "equipo": "Celta B",
     "elo": 1433,
     "ataque": 0.934,
-    "defensa": 1.553
+    "defensa": 1.552
    },
    {
     "equipo": "Eldense",
