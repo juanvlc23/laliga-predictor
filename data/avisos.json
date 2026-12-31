@@ -1,26 +1,195 @@
 {
  "avisados": [
-  "2026-12-19|Almeria|Valladolid",
-  "2026-12-19|Barcelona|Sociedad",
-  "2026-12-19|Burgos|Girona",
-  "2026-12-19|Ceuta|Eibar",
-  "2026-12-19|Osasuna|Villarreal",
-  "2026-12-19|Sabadell|Las Palmas",
-  "2026-12-19|Sevilla|Santander",
-  "2026-12-19|Sociedad B|Cordoba",
-  "2026-12-19|Valencia|Espanol",
-  "2026-12-20|Alaves|Elche",
-  "2026-12-20|Albacete|Mallorca",
-  "2026-12-20|Andorra|Cadiz",
-  "2026-12-20|Castellon|Granada",
-  "2026-12-20|Celta|Ath Madrid",
-  "2026-12-20|Getafe|Levante",
-  "2026-12-20|La Coruna|Real Madrid",
-  "2026-12-20|Sp Gijon|Leganes",
-  "2026-12-20|Tenerife|Oviedo",
-  "2026-12-20|Vallecano|Malaga",
-  "2026-12-21|Ath Bilbao|Betis",
-  "2026-12-21|Celta B|Eldense"
+  "2027-01-02|Eibar|Sociedad B",
+  "2027-01-02|Espanol|Barcelona",
+  "2027-01-02|Girona|Sabadell",
+  "2027-01-02|Granada|Almeria",
+  "2027-01-02|Levante|Valencia",
+  "2027-01-02|Sociedad|Osasuna",
+  "2027-01-02|Valladolid|Burgos",
+  "2027-01-02|Vallecano|Ath Madrid",
+  "2027-01-03|Cadiz|Albacete",
+  "2027-01-03|Celta|La Coruna",
+  "2027-01-03|Cordoba|Andorra",
+  "2027-01-03|Las Palmas|Tenerife",
+  "2027-01-03|Malaga|Elche",
+  "2027-01-03|Mallorca|Sp Gijon",
+  "2027-01-03|Oviedo|Castellon",
+  "2027-01-03|Real Madrid|Getafe",
+  "2027-01-03|Santander|Ath Bilbao",
+  "2027-01-03|Villarreal|Sevilla",
+  "2027-01-04|Betis|Alaves",
+  "2027-01-04|Eldense|Ceuta",
+  "2027-01-04|Leganes|Celta B"
  ],
- "signos": {}
+ "signos": {
+  "2027-01-02|Vallecano|Ath Madrid": {
+   "pick": "2",
+   "prob": {
+    "1": 0.1996,
+    "X": 0.2387,
+    "2": 0.5617
+   }
+  },
+  "2027-01-02|Levante|Valencia": {
+   "pick": "1",
+   "prob": {
+    "1": 0.3651,
+    "X": 0.2861,
+    "2": 0.3488
+   }
+  },
+  "2027-01-02|Sociedad|Osasuna": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5797,
+    "X": 0.2274,
+    "2": 0.1929
+   }
+  },
+  "2027-01-02|Espanol|Barcelona": {
+   "pick": "2",
+   "prob": {
+    "1": 0.0742,
+    "X": 0.1181,
+    "2": 0.8077
+   }
+  },
+  "2027-01-03|Villarreal|Sevilla": {
+   "pick": "1",
+   "prob": {
+    "1": 0.4936,
+    "X": 0.2481,
+    "2": 0.2583
+   }
+  },
+  "2027-01-03|Real Madrid|Getafe": {
+   "pick": "1",
+   "prob": {
+    "1": 0.8704,
+    "X": 0.0836,
+    "2": 0.046
+   }
+  },
+  "2027-01-03|Malaga|Elche": {
+   "pick": "1",
+   "prob": {
+    "1": 0.3771,
+    "X": 0.2687,
+    "2": 0.3542
+   }
+  },
+  "2027-01-03|Santander|Ath Bilbao": {
+   "pick": "2",
+   "prob": {
+    "1": 0.2218,
+    "X": 0.2229,
+    "2": 0.5553
+   }
+  },
+  "2027-01-03|Celta|La Coruna": {
+   "pick": "1",
+   "prob": {
+    "1": 0.4921,
+    "X": 0.2718,
+    "2": 0.2361
+   }
+  },
+  "2027-01-04|Betis|Alaves": {
+   "pick": "1",
+   "prob": {
+    "1": 0.562,
+    "X": 0.2335,
+    "2": 0.2045
+   }
+  },
+  "2027-01-02|Eibar|Sociedad B": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5383,
+    "X": 0.2473,
+    "2": 0.2143
+   }
+  },
+  "2027-01-02|Girona|Sabadell": {
+   "pick": "1",
+   "prob": {
+    "1": 0.4984,
+    "X": 0.2705,
+    "2": 0.231
+   }
+  },
+  "2027-01-02|Valladolid|Burgos": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5051,
+    "X": 0.2681,
+    "2": 0.2268
+   }
+  },
+  "2027-01-02|Granada|Almeria": {
+   "pick": "1",
+   "prob": {
+    "1": 0.3587,
+    "X": 0.2961,
+    "2": 0.3452
+   }
+  },
+  "2027-01-03|Cordoba|Andorra": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5031,
+    "X": 0.2481,
+    "2": 0.2488
+   }
+  },
+  "2027-01-03|Cadiz|Albacete": {
+   "pick": "1",
+   "prob": {
+    "1": 0.3668,
+    "X": 0.2793,
+    "2": 0.354
+   }
+  },
+  "2027-01-03|Las Palmas|Tenerife": {
+   "pick": "1",
+   "prob": {
+    "1": 0.4519,
+    "X": 0.2843,
+    "2": 0.2638
+   }
+  },
+  "2027-01-03|Oviedo|Castellon": {
+   "pick": "2",
+   "prob": {
+    "1": 0.2496,
+    "X": 0.2695,
+    "2": 0.4809
+   }
+  },
+  "2027-01-03|Mallorca|Sp Gijon": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5213,
+    "X": 0.266,
+    "2": 0.2127
+   }
+  },
+  "2027-01-04|Leganes|Celta B": {
+   "pick": "1",
+   "prob": {
+    "1": 0.533,
+    "X": 0.2511,
+    "2": 0.216
+   }
+  },
+  "2027-01-04|Eldense|Ceuta": {
+   "pick": "1",
+   "prob": {
+    "1": 0.5522,
+    "X": 0.251,
+    "2": 0.1968
+   }
+  }
+ }
 }
