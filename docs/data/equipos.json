@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-30T22:46:05Z",
+  "actualizado": "2026-12-31T06:17:57Z",
   "temporada": "2026/27",
   "partidos_historico": 8801,
   "ultimo_partido": {
@@ -65,7 +65,7 @@
     "equipo": "Alaves",
     "elo": 1630,
     "ataque": 1.22,
-    "defensa": 0.83
+    "defensa": 0.831
    },
    {
     "equipo": "Valencia",
@@ -130,7 +130,7 @@
    {
     "equipo": "Elche",
     "elo": 1561,
-    "ataque": 1.064,
+    "ataque": 1.063,
     "defensa": 0.883
    },
    {
@@ -151,13 +151,13 @@
     "equipo": "Mallorca",
     "elo": 1592,
     "ataque": 0.941,
-    "defensa": 0.734
+    "defensa": 0.733
    },
    {
     "equipo": "Almeria",
     "elo": 1582,
     "ataque": 1.298,
-    "defensa": 1.17
+    "defensa": 1.171
    },
    {
     "equipo": "Girona",
@@ -199,7 +199,7 @@
     "equipo": "Sp Gijon",
     "elo": 1489,
     "ataque": 0.905,
-    "defensa": 1.05
+    "defensa": 1.049
    },
    {
     "equipo": "Oviedo",
@@ -223,7 +223,7 @@
     "equipo": "Valladolid",
     "elo": 1458,
     "ataque": 0.916,
-    "defensa": 1.232
+    "defensa": 1.231
    },
    {
     "equipo": "Andorra",
@@ -271,7 +271,7 @@
     "equipo": "Ceuta",
     "elo": 1351,
     "ataque": 0.766,
-    "defensa": 1.604
+    "defensa": 1.603
    }
   ]
  }
