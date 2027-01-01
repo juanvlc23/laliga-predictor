@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-31T23:36:04Z",
+  "actualizado": "2027-01-01T06:51:28Z",
   "temporada": "2026/27",
   "partidos_historico": 8801,
   "ultimo_partido": {
@@ -28,7 +28,7 @@
    {
     "equipo": "Real Madrid",
     "elo": 1920,
-    "ataque": 2.056,
+    "ataque": 2.055,
     "defensa": 0.524
    },
    {
@@ -40,14 +40,14 @@
    {
     "equipo": "Villarreal",
     "elo": 1761,
-    "ataque": 1.694,
-    "defensa": 0.745
+    "ataque": 1.695,
+    "defensa": 0.743
    },
    {
     "equipo": "Betis",
     "elo": 1732,
     "ataque": 1.489,
-    "defensa": 0.808
+    "defensa": 0.809
    },
    {
     "equipo": "Ath Bilbao",
@@ -64,32 +64,32 @@
    {
     "equipo": "Alaves",
     "elo": 1630,
-    "ataque": 1.22,
+    "ataque": 1.221,
     "defensa": 0.831
    },
    {
     "equipo": "Valencia",
     "elo": 1623,
-    "ataque": 1.057,
+    "ataque": 1.054,
     "defensa": 0.826
    },
    {
     "equipo": "Vallecano",
     "elo": 1619,
-    "ataque": 1.044,
-    "defensa": 0.827
+    "ataque": 1.042,
+    "defensa": 0.828
    },
    {
     "equipo": "Sociedad",
     "elo": 1618,
-    "ataque": 1.373,
-    "defensa": 0.994
+    "ataque": 1.374,
+    "defensa": 0.995
    },
    {
     "equipo": "Espanol",
     "elo": 1610,
     "ataque": 1.012,
-    "defensa": 0.744
+    "defensa": 0.745
    },
    {
     "equipo": "Celta",
@@ -112,7 +112,7 @@
    {
     "equipo": "Osasuna",
     "elo": 1572,
-    "ataque": 1.052,
+    "ataque": 1.051,
     "defensa": 0.921
    },
    {
@@ -124,8 +124,8 @@
    {
     "equipo": "Getafe",
     "elo": 1562,
-    "ataque": 0.682,
-    "defensa": 0.711
+    "ataque": 0.684,
+    "defensa": 0.71
    },
    {
     "equipo": "Elche",
@@ -151,19 +151,19 @@
     "equipo": "Mallorca",
     "elo": 1592,
     "ataque": 0.941,
-    "defensa": 0.733
+    "defensa": 0.734
    },
    {
     "equipo": "Almeria",
     "elo": 1582,
     "ataque": 1.298,
-    "defensa": 1.171
+    "defensa": 1.17
    },
    {
     "equipo": "Girona",
     "elo": 1579,
-    "ataque": 1.121,
-    "defensa": 0.869
+    "ataque": 1.12,
+    "defensa": 0.87
    },
    {
     "equipo": "Eibar",
@@ -211,7 +211,7 @@
     "equipo": "Sabadell",
     "elo": 1472,
     "ataque": 0.667,
-    "defensa": 0.808
+    "defensa": 0.809
    },
    {
     "equipo": "Albacete",
@@ -223,13 +223,13 @@
     "equipo": "Valladolid",
     "elo": 1458,
     "ataque": 0.916,
-    "defensa": 1.231
+    "defensa": 1.232
    },
    {
     "equipo": "Andorra",
     "elo": 1453,
     "ataque": 1.004,
-    "defensa": 1.268
+    "defensa": 1.267
    },
    {
     "equipo": "Tenerife",
